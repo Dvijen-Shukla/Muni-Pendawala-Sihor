@@ -1,0 +1,63 @@
+<nav class="nav">
+    <div class="nav-container">
+        <!-- Logo Section -->
+        <div class="nav-logo">
+            <img src="img/MUNI ADVERT.png" alt="Muni Pendawala Logo">
+            <span><img src="img/MUNI ADVERT 2.png" alt=""></span>
+        </div>
+
+        <!-- Links -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about2.html">About</a></li>
+            <li><a href="productt.html?cat=sweets">Sweets</a></li>
+            <li><a href="productt.html?cat=namkeen">Namkeen</a></li>
+            <li><a href="productt.html">Products</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <!-- Right Side Items -->
+        <div class="nav-right">
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+            <div class="nav-hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEARCH OVERLAY - Added directly in navbar.html -->
+    <div class="search-overlay" id="searchOverlay">
+        <!-- SEPARATE SEARCH BOX -->
+        <div class="search-box-container">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+            </div>
+        </div>
+
+        <!-- SEARCH POPUP -->
+        <div class="search-popup" id="searchPopup">
+            <!-- Products will be shown here when searching -->
+            <div id="searchResultsContainer"></div>
+            
+            <!-- Default categories when no search -->
+            <div id="defaultContent" class="default-content">
+                <div class="empty-search">
+                    <i class="fas fa-search"></i>
+                    <small>Search by name or category</small>
+                </div>
+                
+                <!-- Categories Section -->
+                <div class="section-separator"></div>
+                
+                <div class="categories-section">
+                    <div class="section-header">
+                        <div class="section-title">Categories</div>
+                    </div>
+                    
+                    <div class="category-grid" id="categoryResults"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>

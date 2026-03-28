@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owner / Our Story</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    .title-container {
+      flex: 1;
+      min-width: 700px;
+      max-width: 800px;
+      padding: 40px;
+    }
+
+    .main-title {
+      font-size: 56px;
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 40px;
+      background: linear-gradient(140deg, #222 20%, #ff4d0096 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      position: relative;
+      letter-spacing: -0.5px;
+    }
+
+    /* SECTION */
+    .owner-section {
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      gap: 48px;
+      padding: 40px;
+    }
+
+    /* LEFT SIDE – OWNER IMAGE */
+    .owner-left {
+      flex: 1;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .owner-left img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    /* RIGHT SIDE */
+    .owner-right {
+      flex: 1;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    /* OWNER CONTENT (TOP) */
+    .owner-content {
+      max-width: 100%;
+    }
+
+    .owner-content p {
+      font-size: 1.8rem;
+      line-height: 1.4;
+      color: #222;
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    space {
+      margin-right: 150px;
+    }
+
+    /* SHOP DETAILS (BOTTOM – ASYMMETRICAL) */
+    .shop-block {
+      display: flex;
+      align-items: flex-end;
+      justify-content: right;
+      gap: 36px;
+      max-width: 100%;
+    }
+
+    .shop-text {
+      font-size: 1rem;
+      line-height: 1.4;
+      font-weight: 350;
+      color: #333;
+      max-width: 350px;
+      margin-right: auto;
+      margin-bottom: 5px;
+    }
+
+
+    .shop-image {
+      width: 280px;
+      height: 270px;
+      flex-shrink: 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .shop-image img {
+      border-radius: 4px;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .owner-section {
+        flex-direction: column;
+        height: auto;
+      }
+
+      .owner-left,
+      .owner-right {
+        height: auto;
+      }
+
+      .owner-left img {
+        height: 60vh;
+      }
+
+      .shop-block {
+        margin-top: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+   <div class="title-container">
+      <h1 class="main-title">Our Story — The People Behind the Shop</h1>
+    </div>
+
+
+  <section class="owner-section">
+    <!-- LEFT : OWNER IMAGE -->
+    <div class="owner-left">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" alt="Owner" />
+    </div>
+
+    <!-- RIGHT : CONTENT -->
+    <div class="owner-right">
+
+      <!-- OWNER STORY (TOP) -->
+      <div class="owner-content">
+        <p>
+          <space></space> Rooted in tradition and shaped by years of dedication, the journey began with a simple belief
+          —
+          to craft authenticity without compromise. Every decision, every process, and every product
+          reflects a quiet commitment to quality and heritage.
+        </p>
+      </div>
+
+      <!-- SHOP DETAILS (BOTTOM ASYMMETRICAL) -->
+      <div class="shop-block">
+        <div class="shop-text">
+          Established in a modest corner, the shop evolved through generations, preserving original methods while
+          quietly refining quality and craft. Each phase of growth remained guided by patience, discipline, and respect
+          for tradition.
+        </div>
+        <div class="shop-image">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" alt="Owner" />
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+
+</html>

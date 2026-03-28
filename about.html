@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy of Handcrafted Taste Since 1912</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+        
+        .about-us-section {
+            min-height: 100vh;
+            width: 100%;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Header section with title and subtitle */
+        .header-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 60px;
+        }
+        
+        .title-container {
+            flex: 1;
+            min-width: 700px;
+            max-width: 600px;
+        }
+        
+        .main-title {
+            font-size: 56px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 40px;
+            background: linear-gradient(140deg, #222 20%, #ff4d0096 100%);
+            /* background: linear-gradient(90deg, #222 40%, #ff0000 100%); */
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            position: relative;
+            letter-spacing: -0.5px;
+        }
+        
+        .subtitle-container {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            padding-top: 10px;
+        }
+        
+        .subtitle {
+            font-size: 20px;
+            font-weight: 550;
+            letter-spacing: -.5px;
+            line-height: 1.4;
+            color: #222;
+        }
+        
+        
+        /* Main image section */
+        .image-container {
+            width: 100%;
+            height: 560px;
+            margin-bottom: 40px;
+            border-radius: 12px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .main-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transition: opacity 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        .main-image.active {
+            opacity: 1;
+        }
+        
+        /* Timeline section below image */
+        .timeline-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            gap: 30px;
+            margin-left: 0;
+        }
+        
+        .timeline-item {
+            flex: 1;
+            min-width: 200px;
+            min-height: 250px;
+            padding-top: 24px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.5s ease;
+            opacity: 0.6;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .timeline-item.active {
+            opacity: 1;
+        }
+        
+        .timeline-item:hover {
+            opacity: 1;
+        }
+        
+        .timeline-title {
+            font-weight: 900;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #111;
+        }
+        
+        .timeline-desc {
+            font-weight: 300;
+            font-size: 16px;
+            color: #111;
+            flex-grow: 1;
+        }
+        
+        /* Default timeline bar (gray background) */
+        .timeline-default-bar {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 0;
+            height: 2px;
+            background-color: #eee;
+            border-radius: 2px;
+            width: 100%;
+        }
+        
+        /* Animated timeline bar (gold fill) */
+        .timeline-fill-bar {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 0;
+            height: 2px;
+            background: rgb(255, 84, 84);
+            transition: width 3s linear;
+            border-radius: 2px;
+        }
+        
+        /* Mobile responsiveness */
+        @media (max-width: 1200px) {
+            .timeline-container {
+                gap: 20px;
+            }
+            
+            .timeline-item {
+                min-width: 250px;
+                padding-top: 24px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .header-container {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .image-container {
+                height: 350px;
+            }
+            
+            .main-title {
+                font-size: 40px;
+            }
+            
+            .timeline-container {
+                flex-direction: column;
+            }
+            
+            .timeline-item {
+                min-height: 200px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .about-us-section {
+                padding: 30px 20px;
+            }
+            
+            .main-title {
+                font-size: 36px;
+            }
+            
+            .subtitle {
+                font-size: 16px;
+            }
+            
+            .image-container {
+                height: 300px;
+                margin-bottom: 40px;
+            }
+            
+            .timeline-title {
+                font-size: 20px;
+            }
+            
+            .timeline-item {
+                padding-top: 24px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .main-title {
+                font-size: 30px;
+            }
+            
+            .timeline-item {
+                padding-top: 24px;
+                min-height: auto;
+            }
+            
+            .timeline-title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="about-us-section">
+        <div class="header-container">
+            <div class="title-container">
+                <h1 class="main-title">A Legacy of Handcrafted Taste Since 1912</h1>
+            </div>
+            <div class="subtitle-container">
+                <p class="subtitle">Since 1912, we have preserved the art of traditional sweet-making with pure ghee, fresh milk, and authentic recipes loved for generations.</p>
+            </div>
+        </div>
+        
+        <div class="image-container">
+            <img src="img/a1.jpg" alt="Traditional sweets preparation" class="main-image active" id="image1">
+            <img src="img/a2.jpg" alt="Traditional sweets preparation" class="main-image" id="image2">
+            <img src="img/a3.jpg" alt="Traditional sweets preparation" class="main-image" id="image3">
+        </div>
+        
+        <div class="timeline-container">
+            <div class="timeline-item active" data-index="0">
+                <div class="timeline-default-bar"></div>
+                <div class="timeline-fill-bar" id="line1"></div>
+                <h3 class="timeline-title">1. Our Beginning – Since 1912</h3>
+                <p class="timeline-desc">Muni Pendawala started in 1912 in Sihor as a small handmade sweets shop. From the beginning, purity, traditional taste, and authentic preparation methods have been our identity.</p>
+            </div>
+            
+            <div class="timeline-item" data-index="1">
+                <div class="timeline-default-bar"></div>
+                <div class="timeline-fill-bar" id="line2"></div>
+                <h3 class="timeline-title">2. Handmade & Authentic</h3>
+                <p class="timeline-desc">All our products — Penda, Mithai, Namkeen, Dairy items, Shreekhand and Mattho — are prepared using traditional handmade techniques. We use high-quality ingredients, pure ghee, and fresh milk products to maintain the original taste.</p>
+            </div>
+            
+            <div class="timeline-item" data-index="2">
+                <div class="timeline-default-bar"></div>
+                <div class="timeline-fill-bar" id="line3"></div>
+                <h3 class="timeline-title">3. Over 110 Years of Trust</h3>
+                <p class="timeline-desc">For more than a century, the shop has been managed by our family across multiple generations. The trust of our customers and consistency in quality is what keeps us growing.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Elements
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            const timelineBars = document.querySelectorAll('.timeline-fill-bar');
+            const images = document.querySelectorAll('.main-image');
+            
+            // Animation timing
+            const lineFillDuration = 3000; // 3 seconds per line
+            const imageTransitionDelay = 200; // 0.2 second delay before image change
+            const pauseBetweenItems = 100; // 0.1 second pause between items
+            
+            // Current active item index
+            let currentIndex = 0;
+            let animationInterval;
+            let isAnimating = false;
+            
+            // Function to reset all timeline items
+            function resetAllItems() {
+                timelineItems.forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // Reset all bars instantly without transition
+                timelineBars.forEach(bar => {
+                    bar.style.transition = 'none';
+                    bar.style.width = '0';
+                    // Force reflow
+                    void bar.offsetWidth;
+                    bar.style.transition = 'width 3s linear';
+                });
+            }
+            
+            // Function to activate a specific timeline item
+            function activateItem(index) {
+                if (isAnimating) return;
+                isAnimating = true;
+                
+                resetAllItems();
+                currentIndex = index;
+                
+                // Activate the selected item
+                timelineItems[index].classList.add('active');
+                
+                // Start the line animation
+                animateLine(index);
+                
+                setTimeout(() => {
+                    isAnimating = false;
+                }, 50);
+            }
+            
+            // Function to animate the line of a specific item
+            function animateLine(index) {
+                const bar = timelineBars[index];
+                const item = timelineItems[index];
+                
+                // Get the full width of the item
+                const itemWidth = item.offsetWidth;
+                
+                // Reset bar width
+                bar.style.width = '0';
+                
+                // Force reflow to ensure reset takes effect
+                void bar.offsetWidth;
+                
+                // Animate the bar to fill with full width
+                setTimeout(() => {
+                    bar.style.width = '100%';
+                }, 10);
+                
+                // Change image after a short delay
+                setTimeout(() => {
+                    changeImage(index);
+                }, imageTransitionDelay);
+            }
+            
+            // Function to change the main image with smooth cross-fade
+            function changeImage(index) {
+                // Remove active class from all images
+                images.forEach(img => {
+                    img.classList.remove('active');
+                });
+                
+                // Add active class to the target image
+                images[index].classList.add('active');
+            }
+            
+            // Function to go to the next item
+            function nextItem() {
+                let nextIndex = currentIndex + 1;
+                
+                // Loop back to the first item
+                if (nextIndex >= timelineItems.length) {
+                    nextIndex = 0;
+                }
+                
+                activateItem(nextIndex);
+            }
+            
+            // Function to start the automatic animation loop
+            function startAnimationLoop() {
+                // Clear any existing interval
+                if (animationInterval) {
+                    clearInterval(animationInterval);
+                }
+                
+                // Start with the first item
+                activateItem(0);
+                
+                // Set interval for the animation loop
+                // Each item gets lineFillDuration + pauseBetweenItems time
+                animationInterval = setInterval(() => {
+                    nextItem();
+                }, lineFillDuration + pauseBetweenItems);
+            }
+            
+            // Add click event listeners to timeline items
+            timelineItems.forEach((item, index) => {
+                item.addEventListener('click', () => {
+                    // Stop the automatic animation
+                    if (animationInterval) {
+                        clearInterval(animationInterval);
+                    }
+                    
+                    // Activate the clicked item
+                    activateItem(index);
+                    
+                    // Restart the animation loop from this item
+                    setTimeout(() => {
+                        startAnimationLoop();
+                    }, lineFillDuration + pauseBetweenItems);
+                });
+            });
+            
+            // Handle window resize - reset bars width
+            window.addEventListener('resize', () => {
+                // Reset all bars
+                timelineBars.forEach(bar => {
+                    bar.style.transition = 'none';
+                    bar.style.width = '0';
+                    void bar.offsetWidth;
+                    bar.style.transition = 'width 3s linear';
+                });
+                
+                // If current item is active, restart its animation
+                if (timelineItems[currentIndex].classList.contains('active')) {
+                    setTimeout(() => {
+                        animateLine(currentIndex);
+                    }, 100);
+                }
+            });
+            
+            // Make sure all timeline items have the same height
+            function equalizeItemHeights() {
+                let maxHeight = 0;
+                
+                // First, reset all heights to auto to get natural heights
+                timelineItems.forEach(item => {
+                    item.style.height = 'auto';
+                });
+                
+                // Find the maximum height
+                timelineItems.forEach(item => {
+                    if (item.offsetHeight > maxHeight) {
+                        maxHeight = item.offsetHeight;
+                    }
+                });
+                
+                // Apply the maximum height to all items
+                timelineItems.forEach(item => {
+                    item.style.height = maxHeight + 'px';
+                });
+            }
+            
+            // Call equalizeItemHeights on load and resize
+            equalizeItemHeights();
+            window.addEventListener('resize', equalizeItemHeights);
+            
+            // Start the animation loop when page loads
+            setTimeout(() => {
+                startAnimationLoop();
+            }, 500);
+        });
+    </script>
+</body>
+</html>

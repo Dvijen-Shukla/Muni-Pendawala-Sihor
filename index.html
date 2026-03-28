@@ -1,0 +1,1643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muni Pendawala Sihor</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="nav">
+        <div class="nav-container">
+            <!-- Logo Section -->
+            <div class="nav-logo">
+                <img src="img/MUNI ADVERT.png" alt="Muni Pendawala Logo">
+                <span><img src="img/MUNI ADVERT 2.png" alt=""></span>
+            </div>
+
+            <!-- Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="about2.html">About</a></li>
+                <li><a href="productt.html?cat=sweets">Sweets</a></li>
+                <li><a href="productt.html?cat=namkeen">Namkeen</a></li>
+                <li><a href="productt.html">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+            <!-- Right Side Items -->
+            <div class="nav-right">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <div class="nav-hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="slider-container">
+            <div class="slider-track">
+                <div class="slide active"
+                    style="background-image: url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');">
+                    <div class="content-container">
+                        <div class="text-content">
+                            <p class="tagline">Since 1985</p>
+                            <h1 class="title">Authentic Sweets Crafted With Tradition</h1>
+                            <p class="description">Every mithai is prepared with pure ingredients, traditional recipes,
+                                and the unmatched legacy of Munni Pendawala.</p>
+                            <a href="#sweets" class="cta-button">
+                                <span>Explore Sweets</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1586444248902-2f64eddc13df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');">
+                    <div class="content-container">
+                        <div class="text-content">
+                            <p class="tagline">Festivals & Celebrations</p>
+                            <h1 class="title">Sweeten Your Special Moments</h1>
+                            <p class="description">Our festive collection brings joy to every occasion with premium
+                                laddus, kaju sweets, and signature Munni Pendawala flavors.</p>
+                            <a href="#sweets" class="cta-button">
+                                <span>Festive Specials</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1603532648955-039310d9ed75?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');">
+                    <div class="content-container">
+                        <div class="text-content">
+                            <p class="tagline">Traditional Flavour</p>
+                            <h1 class="title">Pure Taste, Trusted Quality</h1>
+                            <p class="description">From classic barfis to premium dry fruit sweets, taste the rich
+                                heritage and purity of Munni Pendawala.</p>
+                            <a href="#sweets" class="cta-button">
+                                <span>Discover More</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Updated Slider Controls - Only arrows in corners -->
+        <div class="slider-controls">
+            <div class="slider-arrow prev">
+                <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="slider-arrow next">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+
+        <div class="decorative-line"></div>
+        <div class="scroll-indicator">Scroll</div>
+    </section>
+
+    <!-- =========================================
+         SWEETS SLIDER SECTION - TITLE STYLE CHANGED
+         ========================================= -->
+    <section id="sweets" class="sweets-slider-section">
+        <div class="dessert-container">
+
+            <div class="title-controls-row">
+                <div class="title-wrapper">
+                    <h2 class="dessert-main-title">
+                        Sihor's Sweet Legacy Muni Pendawala
+                    </h2>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="control-btn prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="control-btn next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="carousel-viewport" id="viewport">
+                <div class="carousel-track" id="carouselTrack"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SSS-Tier About Us Section -->
+    <section id="about" class="about-us-section">
+        <div class="header-container">
+            <div class="title-container">
+                <h1 class="main-title">A Legacy of Handcrafted Taste Since 1912</h1>
+            </div>
+            <div class="subtitle-container">
+                <p class="subtitle">Since 1912, we have preserved the art of traditional sweet-making with pure ghee,
+                    fresh milk, and authentic recipes loved for generations.</p>
+            </div>
+        </div>
+
+        <!-- Main image container (visible on desktop only) -->
+        <div class="image-container">
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Traditional sweets preparation" class="main-image active" id="image1">
+            <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Traditional sweets preparation" class="main-image" id="image2">
+            <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                alt="Traditional sweets preparation" class="main-image" id="image3">
+        </div>
+
+        <!-- Timeline items (transform to grid cards on mobile) -->
+        <div class="timeline-container">
+            <div class="timeline-item active" data-index="0">
+                <div class="timeline-default-bar"></div>
+                <div class="timeline-fill-bar" id="line1"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">1. Our Beginning – Since 1912</h3>
+                    <p class="timeline-desc">Muni Pendawala started in 1912 in Sihor as a small handmade sweets shop.
+                        From the beginning, purity, traditional taste, and authentic preparation methods have been our
+                        identity.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-index="1">
+                <div class="timeline-default-bar"></div>
+                <div class="timeline-fill-bar" id="line2"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">2. Handmade & Authentic</h3>
+                    <p class="timeline-desc">All our products — Penda, Mithai, Namkeen, Dairy items, Shreekhand and
+                        Mattho — are prepared using traditional handmade techniques. We use high-quality ingredients,
+                        pure ghee, and fresh milk products to maintain the original taste.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-index="2">
+                <div class="timeline-default-bar"></div>
+                <div class="timeline-fill-bar" id="line3"></div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">3. Over 110 Years of Trust</h3>
+                    <p class="timeline-desc">For more than a century, the shop has been managed by our family across
+                        multiple generations. The trust of our customers and consistency in quality is what keeps us
+                        growing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         WHY PEOPLE LOVE US SECTION - ADDED HERE
+         ========================================= -->
+    <section id="why-love-us" class="why-love-us-section">
+        <div class="container">
+            <!-- Header matching About Us section -->
+            <div class="header-container">
+                <div class="title-container">
+                    <h1 class="main-title">Why People Love Muni Pendawala</h1>
+                </div>
+                <div class="subtitle-container">
+                    <p class="subtitle">Discover the four pillars of our century-old legacy that have made us Sihor's
+                        most trusted sweet makers since 1912.</p>
+                </div>
+            </div>
+
+            <!-- Icons and Descriptions Row -->
+            <div class="icons-description-row">
+                <!-- Icon 1 -->
+                <div class="icon-item">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="icon-title">Authentic Taste</h3>
+                    <p class="icon-desc">Traditional recipes unchanged for over 110 years, prepared with the same love
+                        and care as in 1912.</p>
+                </div>
+
+                <!-- Icon 2 -->
+                <div class="icon-item">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="icon-title">Pure Ingredients</h3>
+                    <p class="icon-desc">Only pure desi ghee, fresh milk, and natural ingredients. No preservatives, no
+                        artificial colors.</p>
+                </div>
+
+                <!-- Icon 3 -->
+                <div class="icon-item">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="icon-title">Handcrafted</h3>
+                    <p class="icon-desc">Every sweet is handmade by our expert artisans using traditional techniques
+                        passed through generations.</p>
+                </div>
+
+                <!-- Icon 4 -->
+                <div class="icon-item">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3 class="icon-title">Generational Trust</h3>
+                    <p class="icon-desc">Trusted by four generations of families in Sihor for all celebrations,
+                        festivals, and special moments.</p>
+                </div>
+            </div>
+
+            <!-- 4 Images in a Row with White Dividers -->
+            <div class="four-images-row">
+                <div class="single-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="single-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="single-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="single-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         SHOP BY CATEGORIES SECTION - ADDED HERE
+         ========================================= -->
+    <section id="shop-categories" class="shop-categories">
+        <!-- Left-Aligned Header -->
+        <div class="shop-header">
+            <div class="shop-title-container">
+                <span class="shop-overview">Premium Collections</span>
+                <h1 class="shop-main-title">Shop by Categories</h1>
+            </div>
+            <div class="shop-subtitle-container">
+                <p class="shop-subtitle">Discover our traditional sweets and snacks across five distinct categories,
+                    each representing our century-old legacy of quality and purity.</p>
+            </div>
+        </div>
+
+        <!-- Elegant 5-Category Grid -->
+        <div class="elegant-grid">
+            <!-- Category 1 -->
+            <div class="elegant-card">
+                <div class="elegant-image">
+                    <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Traditional Sweets">
+                </div>
+                <div class="blur-overlay"></div>
+                <div class="elegant-name">
+                    <h3 class="category-name-main">Traditional Sweets</h3>
+                </div>
+                <div class="category-count">25+ Varieties</div>
+                <a href="#" class="explore-button">
+                    <span class="explore-text">Explore</span>
+                    <i class="fas fa-arrow-up explore-arrow"></i>
+                </a>
+            </div>
+
+            <!-- Category 2 -->
+            <div class="elegant-card">
+                <div class="elegant-image">
+                    <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Dry Fruit Mithai">
+                </div>
+                <div class="blur-overlay"></div>
+                <div class="elegant-name">
+                    <h3 class="category-name-main">Dry Fruit Mithai</h3>
+                </div>
+                <div class="category-count">18+ Varieties</div>
+                <a href="#" class="explore-button">
+                    <span class="explore-text">Explore</span>
+                    <i class="fas fa-arrow-up explore-arrow"></i>
+                </a>
+            </div>
+
+            <!-- Category 3 -->
+            <div class="elegant-card">
+                <div class="elegant-image">
+                    <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Festive Specials">
+                </div>
+                <div class="blur-overlay"></div>
+                <div class="elegant-name">
+                    <h3 class="category-name-main">Festive Specials</h3>
+                </div>
+                <div class="category-count">Seasonal Collection</div>
+                <a href="#" class="explore-button">
+                    <span class="explore-text">Explore</span>
+                    <i class="fas fa-arrow-up explore-arrow"></i>
+                </a>
+            </div>
+
+            <!-- Category 4 -->
+            <div class="elegant-card">
+                <div class="elegant-image">
+                    <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Dry Fruit Mithai">
+                </div>
+                <div class="blur-overlay"></div>
+                <div class="elegant-name">
+                    <h3 class="category-name-main">Savory Snacks</h3>
+                </div>
+                <div class="category-count">20+ Varieties</div>
+                <a href="#" class="explore-button">
+                    <span class="explore-text">Explore</span>
+                    <i class="fas fa-arrow-up explore-arrow"></i>
+                </a>
+            </div>
+
+            <!-- Category 5 -->
+            <div class="elegant-card">
+                <div class="elegant-image">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Dairy Delights">
+                </div>
+                <div class="blur-overlay"></div>
+                <div class="elegant-name">
+                    <h3 class="category-name-main">Dairy Delights</h3>
+                </div>
+                <div class="category-count">12+ Varieties</div>
+                <a href="#" class="explore-button">
+                    <span class="explore-text">Explore</span>
+                    <i class="fas fa-arrow-up explore-arrow"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Minimal View All -->
+        <!-- <div class="view-all-elegant">
+            <a href="#" class="view-all-link-elegant">
+                <span>View All Products</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div> -->
+    </section>
+
+    <section class="testimonial-wrapper">
+        <div class="left-section">
+            <span class="small-title">What our clients say</span>
+            <!-- UPDATED: Testimonial title now matches About Us -->
+            <h1 class="main-title">Stories and Feedback<br>from Our Architecture Clients</h1>
+        </div>
+
+        <div class="scrollbar-area">
+            <!-- Custom Scrollbar -->
+            <div class="custom-scrollbar" id="customScrollbar">
+                <div class="thumb" id="scrollThumb"></div>
+            </div>
+
+            <!-- Testimonials Container -->
+            <div class="right-section" id="testimonialsContainer">
+                <div class="testimonials-inner">
+                    <div class="testimonial">
+                        <div class="t-header">
+                            <img src="https://i.pravatar.cc/50?img=12" alt="user" />
+                            <span class="name">Surjeet Sam Das</span>
+                            <div class="rating"><span class="star">★</span> 5.0</div>
+                        </div>
+                        <p class="desc">Rebuild transformed our home into a modern, functional space. Their team
+                            was
+                            attentive and reliable throughout the process. We're thrilled with the beautiful,
+                            practical
+                            results.</p>
+                    </div>
+
+                    <div class="testimonial">
+                        <div class="t-header">
+                            <img src="https://i.pravatar.cc/50?img=32" alt="user" />
+                            <span class="name">Ishita Khan</span>
+                            <div class="rating"><span class="star">★</span> 5.0</div>
+                        </div>
+                        <p class="desc">Rebuild redesigned our office into a vibrant environment. They captured
+                            our
+                            vision
+                            perfectly and stayed on budget. The new workspace inspires creativity every day.</p>
+                    </div>
+
+                    <div class="testimonial">
+                        <div class="t-header">
+                            <img src="https://i.pravatar.cc/50?img=33" alt="user" />
+                            <span class="name">Rajesh Kumar</span>
+                            <div class="rating"><span class="star">★</span> 4.8</div>
+                        </div>
+                        <p class="desc">Excellent service and attention to detail. The team was professional and
+                            delivered beyond our expectations. Highly recommend their architecture services.</p>
+                    </div>
+
+                    <div class="testimonial">
+                        <div class="t-header">
+                            <img src="https://i.pravatar.cc/50?img=44" alt="user" />
+                            <span class="name">Priya Sharma</span>
+                            <div class="rating"><span class="star">★</span> 5.0</div>
+                        </div>
+                        <p class="desc">Working with Rebuild was a pleasure. They understood our needs and
+                            created a
+                            space that perfectly balances aesthetics and functionality. The entire process was
+                            smooth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimal FAQ Section -->
+    <section class="minimal-faq">
+        <div class="faq-container">
+            <!-- Left Column - Elegant Typography -->
+            <div class="faq-left">
+                <div class="faq-header">
+                    <span class="shop-overview">FAQ</span>
+                    <!-- UPDATED: FAQ title now matches About Us -->
+                    <h1 class="main-title">Questions & Answers</h1>
+                </div>
+            </div>
+
+            <!-- Right Column - Elegant Accordion -->
+            <div class="faq-right">
+                <div class="accordion-container">
+                    <!-- FAQ 1 -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <div class="accordion-title">
+                                <div class="question-mark"></div>
+                                <h3>What makes your sweets authentic?</h3>
+                            </div>
+                            <div class="accordion-toggle">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-answer">
+                                <p>We use century-old recipes with pure desi ghee, fresh milk from local farms, and
+                                    traditional preparation methods unchanged since 1912. No artificial preservatives,
+                                    colors, or flavors.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <div class="accordion-title">
+                                <div class="question-mark"></div>
+                                <h3>Do you deliver outside Sihor?</h3>
+                            </div>
+                            <div class="accordion-toggle">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-answer">
+                                <p>Yes! We deliver across Gujarat with special packaging to maintain freshness. Contact
+                                    us for shipping details and minimum order requirements for delivery outside Sihor.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <div class="accordion-title">
+                                <div class="question-mark"></div>
+                                <h3>How to place bulk orders?</h3>
+                            </div>
+                            <div class="accordion-toggle">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-answer">
+                                <p>For weddings and festivals, visit our shop or call at least 3 days in advance. We
+                                    offer custom sweet boxes, gift packaging, and can create special sweets based on
+                                    your requirements.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <div class="accordion-title">
+                                <div class="question-mark"></div>
+                                <h3>What are your shop timings?</h3>
+                            </div>
+                            <div class="accordion-toggle">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-answer">
+                                <p>We're open 8 AM to 10 PM daily. Extended hours during festival seasons. Closed on
+                                    major public holidays. Fresh batches prepared every morning.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <div class="accordion-title">
+                                <div class="question-mark"></div>
+                                <h3>Do you have sugar-free options?</h3>
+                            </div>
+                            <div class="accordion-toggle">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-answer">
+                                <p>Yes! We offer select sweets made with natural sweeteners. Perfect for
+                                    health-conscious customers. Please inquire about our sugar-free range when you visit
+                                    or call.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="contact-minimal">
+                    <p class="contact-text">Still have questions?</p>
+                    <a href="#" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact us via email</span>
+                    </a>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Top Section: Title, Description, Subscription -->
+        <div class="footer-main">
+            <!-- Left: Title -->
+            <div class="footer-section">
+                <img src="img/MUNI ADVERT.png" alt="">
+                <div class="footer-title">
+                    <img src="img/MUNI ADVERT 2.png" alt="">
+                </div>
+            </div>
+            <!-- Center: Description -->
+            <div class="footer-section">
+                <p class="footer-description">Inspiring change through authentic storytelling and meaningful
+                    connections. Join our community for insights and inspiration.</p>
+            </div>
+            <!-- Right: Email Subscription -->
+            <div class="footer-section subscription">
+                <h3>Subscribe for Updates</h3>
+                <form class="subscribe-form">
+                    <input type="email" class="email-input" placeholder="Your email address" required>
+                    <button type="submit" class="subscribe-btn">Join</button>
+                </form>
+            </div>
+        </div>
+        <!-- Separator Line -->
+        <div class="footer-separator"></div>
+        <!-- Bottom Section: Social Links & Copyright -->
+        <div class="footer-bottom">
+            <!-- Left: Social Links -->
+            <div class="social-links">
+                <a href="#" class="social-icon instagram" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-icon facebook" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon linkedin" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-icon twitter" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon youtube" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            <!-- Right: Copyright -->
+            <div class="copyright">
+                &copy;  2026 Muni Pendawala, Sihor. All rights reserved.
+                Designed & Developed by Sigma Code
+
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile menu toggle
+            const hamburger = document.querySelector('.nav-hamburger');
+            const navLinks = document.querySelector('.nav-links');
+
+            if (hamburger) {
+                hamburger.addEventListener('click', () => {
+                    navLinks.classList.toggle('show');
+                });
+            }
+
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', (e) => {
+                if (hamburger && navLinks) {
+                    if (!hamburger.contains(e.target) && !navLinks.contains(e.target)) {
+                        navLinks.classList.remove('show');
+                    }
+                }
+            });
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+
+                        // Close mobile menu if open
+                        if (navLinks) {
+                            navLinks.classList.remove('show');
+                        }
+                    }
+                });
+            });
+
+            // Slider functionality
+            const sliderTrack = document.querySelector('.slider-track');
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.querySelector('.prev');
+            const nextBtn = document.querySelector('.next');
+            let currentSlide = 0;
+            let slideInterval;
+            const totalSlides = slides.length;
+
+            if (sliderTrack && slides.length > 0) {
+                // Function to update slider position
+                function updateSlider() {
+                    sliderTrack.style.transform = `translateX(-${currentSlide * (100 / totalSlides)}%)`;
+
+                    // Update active classes
+                    slides.forEach((slide, index) => {
+                        slide.classList.toggle('active', index === currentSlide);
+                    });
+                }
+
+                // Next slide function
+                function nextSlide() {
+                    currentSlide = (currentSlide + 1) % totalSlides;
+                    updateSlider();
+                }
+
+                // Previous slide function
+                function prevSlide() {
+                    currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                    updateSlider();
+                }
+
+                // Start automatic slideshow
+                function startSlideShow() {
+                    slideInterval = setInterval(nextSlide, 5000);
+                }
+
+                // Stop automatic slideshow
+                function stopSlideShow() {
+                    clearInterval(slideInterval);
+                }
+
+                // Event listeners for slider
+                if (nextBtn) {
+                    nextBtn.addEventListener('click', () => {
+                        nextSlide();
+                        stopSlideShow();
+                        startSlideShow();
+                    });
+                }
+
+                if (prevBtn) {
+                    prevBtn.addEventListener('click', () => {
+                        prevSlide();
+                        stopSlideShow();
+                        startSlideShow();
+                    });
+                }
+
+                // Keyboard navigation
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowRight') {
+                        nextSlide();
+                        stopSlideShow();
+                        startSlideShow();
+                    } else if (e.key === 'ArrowLeft') {
+                        prevSlide();
+                        stopSlideShow();
+                        startSlideShow();
+                    }
+                });
+
+                // Pause slideshow on hover
+                if (sliderTrack) {
+                    sliderTrack.addEventListener('mouseenter', stopSlideShow);
+                    sliderTrack.addEventListener('mouseleave', startSlideShow);
+                }
+
+                // Start the slideshow
+                startSlideShow();
+            }
+
+            // FAQ Accordion Functionality
+            const accordionItems = document.querySelectorAll('.accordion-item');
+
+            if (accordionItems.length > 0) {
+                // Open first item by default
+                accordionItems[0].classList.add('active');
+                const firstContent = accordionItems[0].querySelector('.accordion-content');
+                if (firstContent) {
+                    firstContent.style.maxHeight = firstContent.scrollHeight + "px";
+                }
+
+                accordionItems.forEach(item => {
+                    const header = item.querySelector('.accordion-header');
+                    const content = item.querySelector('.accordion-content');
+                    const toggleIcon = item.querySelector('.accordion-toggle i');
+
+                    header.addEventListener('click', () => {
+                        const isActive = item.classList.contains('active');
+
+                        // Close all items
+                        accordionItems.forEach(otherItem => {
+                            if (otherItem !== item) {
+                                otherItem.classList.remove('active');
+                                const otherContent = otherItem.querySelector('.accordion-content');
+                                const otherIcon = otherItem.querySelector('.accordion-toggle i');
+                                if (otherContent) otherContent.style.maxHeight = null;
+                                if (otherIcon) otherIcon.className = 'fas fa-plus';
+                            }
+                        });
+
+                        // Toggle clicked item
+                        if (!isActive) {
+                            item.classList.add('active');
+                            if (content) content.style.maxHeight = content.scrollHeight + "px";
+                            if (toggleIcon) toggleIcon.className = 'fas fa-minus';
+                        } else {
+                            item.classList.remove('active');
+                            if (content) content.style.maxHeight = null;
+                            if (toggleIcon) toggleIcon.className = 'fas fa-plus';
+                        }
+                    });
+                });
+            }
+
+            // About Us Timeline functionality
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            const timelineBars = document.querySelectorAll('.timeline-fill-bar');
+            const images = document.querySelectorAll('.main-image');
+
+            if (timelineItems.length > 0 && window.innerWidth > 768) {
+                let currentIndex = 0;
+                let animationInterval;
+
+                // Function to reset all timeline items
+                function resetAllItems() {
+                    timelineItems.forEach(item => {
+                        item.classList.remove('active');
+                    });
+
+                    // Reset all bars instantly without transition
+                    timelineBars.forEach(bar => {
+                        bar.style.transition = 'none';
+                        bar.style.width = '0';
+                        // Force reflow
+                        void bar.offsetWidth;
+                        bar.style.transition = 'width 3s linear';
+                    });
+                }
+
+                // Function to activate a specific timeline item
+                function activateItem(index) {
+                    resetAllItems();
+                    currentIndex = index;
+
+                    // Activate the selected item
+                    timelineItems[index].classList.add('active');
+
+                    // Start the line animation
+                    animateLine(index);
+                }
+
+                // Function to animate the line of a specific item
+                function animateLine(index) {
+                    const bar = timelineBars[index];
+                    if (!bar) return;
+
+                    // Reset bar width
+                    bar.style.width = '0';
+
+                    // Force reflow to ensure reset takes effect
+                    void bar.offsetWidth;
+
+                    // Animate the bar to fill with full width
+                    setTimeout(() => {
+                        bar.style.width = '100%';
+                    }, 10);
+
+                    // Change image after a short delay
+                    setTimeout(() => {
+                        changeImage(index);
+                    }, 200);
+                }
+
+                // Function to change the main image
+                function changeImage(index) {
+                    // Remove active class from all images
+                    images.forEach(img => {
+                        img.classList.remove('active');
+                    });
+
+                    // Add active class to the target image
+                    if (images[index]) {
+                        images[index].classList.add('active');
+                    }
+                }
+
+                // Function to go to the next item
+                function nextItem() {
+                    let nextIndex = currentIndex + 1;
+                    if (nextIndex >= timelineItems.length) {
+                        nextIndex = 0;
+                    }
+                    activateItem(nextIndex);
+                }
+
+                // Add click event listeners to timeline items
+                timelineItems.forEach((item, index) => {
+                    item.addEventListener('click', () => {
+                        // Stop the automatic animation
+                        if (animationInterval) {
+                            clearInterval(animationInterval);
+                        }
+
+                        // Activate the clicked item
+                        activateItem(index);
+
+                        // Restart the animation loop from this item
+                        setTimeout(() => {
+                            startAnimationLoop();
+                        }, 3100);
+                    });
+                });
+
+                // Function to start animation loop
+                function startAnimationLoop() {
+                    if (animationInterval) {
+                        clearInterval(animationInterval);
+                    }
+                    activateItem(0);
+                    animationInterval = setInterval(() => {
+                        nextItem();
+                    }, 3100);
+                }
+
+                // Start the animation loop when page loads
+                setTimeout(() => {
+                    startAnimationLoop();
+                }, 500);
+            }
+
+            // Add scroll animation for elements
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // =========================================
+            // SWEETS SLIDER JAVASCRIPT - UNCHANGED
+            // =========================================
+            const dessertData = [
+                { id: 1, name: "Mohanthal", ingredients: "Gram Flour, Pure Ghee, Sugar, Almonds, Pistachios", image: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=800&auto=format&fit=crop" },
+                { id: 2, name: "Ghari", ingredients: "Refined Flour, Ghee, Sugar, Mawa, Dry Fruits", image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&auto=format&fit=crop" },
+                { id: 3, name: "Kaju Katli", ingredients: "Cashew Paste, Sugar, Cardamom, Edible Silver Leaf", image: "https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=800&auto=format&fit=crop" },
+                { id: 4, name: "Magas", ingredients: "Roasted Gram Flour, Ghee, Sugar, Cardamom", image: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&auto=format&fit=crop" },
+                { id: 5, name: "Sukhadi", ingredients: "Whole Wheat Flour, Pure Jaggery, Ghee", image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&auto=format&fit=crop" },
+                { id: 6, name: "Pedha", ingredients: "Milk Solids, Sugar, Cardamom, Saffron", image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800&auto=format&fit=crop" }
+            ];
+
+            const carouselTrack = document.getElementById('carouselTrack');
+            const viewport = document.getElementById('viewport');
+
+            let currentPosition = 0;
+            let itemWidth = 0;
+            let totalItems = dessertData.length;
+            let isTransitioning = false;
+            let autoPlayTimer;
+
+            const slideSpeed = 300;
+            const autoPlayInterval = 2500;
+
+            function createDessertItem(item) {
+                return `
+                <div class="dessert-item">
+                    <img src="${item.image}" class="item-image" alt="${item.name}">
+                    <div class="blur-overlay"></div>
+                    <div class="item-content">
+                        <h3 class="dessert-title">${item.name}</h3>
+                        <p class="recipe-details">${item.ingredients}</p>
+                    </div>
+                    <button class="action-button">↗</button>
+                </div>`;
+            }
+
+            function initCarousel() {
+                carouselTrack.innerHTML = '';
+                [...dessertData, ...dessertData, ...dessertData].forEach(item => {
+                    const div = document.createElement('div');
+                    div.style.contents = 'true';
+                    div.innerHTML = createDessertItem(item);
+                    carouselTrack.appendChild(div.firstElementChild);
+                });
+
+                setTimeout(() => {
+                    updateItemDimensions();
+                    startAutoPlay();
+                }, 100);
+            }
+
+            function updateItemDimensions() {
+                const firstItem = document.querySelector('.dessert-item');
+                if (firstItem) {
+                    itemWidth = firstItem.getBoundingClientRect().width + 24;
+                    currentPosition = totalItems;
+                    carouselTrack.style.transition = 'none';
+                    carouselTrack.style.transform = `translateX(-${currentPosition * itemWidth}px)`;
+                }
+            }
+
+            function moveCarousel() {
+                if (isTransitioning) return;
+                isTransitioning = true;
+
+                carouselTrack.style.transition = `transform ${slideSpeed}ms cubic-bezier(0.23, 1, 0.32, 1)`;
+                carouselTrack.style.transform = `translateX(-${currentPosition * itemWidth}px)`;
+
+                setTimeout(() => {
+                    if (currentPosition >= totalItems * 2) {
+                        carouselTrack.style.transition = 'none';
+                        currentPosition = totalItems;
+                        carouselTrack.style.transform = `translateX(-${currentPosition * itemWidth}px)`;
+                    } else if (currentPosition < totalItems) {
+                        carouselTrack.style.transition = 'none';
+                        currentPosition = totalItems * 2 - (totalItems - currentPosition);
+                        carouselTrack.style.transform = `translateX(-${currentPosition * itemWidth}px)`;
+                    }
+                    isTransitioning = false;
+                }, slideSpeed);
+
+            }
+
+            function startAutoPlay() {
+                autoPlayTimer = setInterval(() => {
+                    currentPosition++;
+                    moveCarousel();
+                }, autoPlayInterval);
+            }
+
+            function stopAutoPlay() {
+                clearInterval(autoPlayTimer);
+            }
+
+            function resetAutoPlay() {
+                stopAutoPlay();
+                startAutoPlay();
+            }
+
+            document.querySelector('.next-btn').onclick = () => {
+                currentPosition++;
+                moveCarousel();
+                resetAutoPlay();
+            };
+
+            document.querySelector('.prev-btn').onclick = () => {
+                currentPosition--;
+                moveCarousel();
+            };
+
+            viewport.addEventListener('mouseenter', stopAutoPlay);
+            viewport.addEventListener('mouseleave', startAutoPlay);
+
+            window.addEventListener('resize', updateItemDimensions);
+
+            // Initialize the sweets slider
+            initCarousel();
+
+            // =========================================
+            // SHOP BY CATEGORIES JAVASCRIPT - ADDED HERE
+            // =========================================
+            const cards = document.querySelectorAll('.elegant-card');
+
+            if (cards.length > 0) {
+                cards.forEach(card => {
+                    // Add click event
+                    card.addEventListener('click', function (e) {
+                        // Don't trigger if clicking the explore button
+                        if (!e.target.closest('.explore-button')) {
+                            const exploreBtn = this.querySelector('.explore-button');
+                            if (exploreBtn) {
+                                // Simulate button click animation
+                                const arrow = exploreBtn.querySelector('.explore-arrow');
+                                if (arrow) {
+                                    arrow.style.transform = 'rotate(45deg) translateX(5px) translateY(-5px)';
+                                    setTimeout(() => {
+                                        arrow.style.transform = 'rotate(45deg)';
+                                    }, 300);
+                                }
+                            }
+                        }
+                    });
+
+                    // Keyboard navigation
+                    card.setAttribute('tabindex', '0');
+                    card.addEventListener('keypress', function (e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            this.click();
+                        }
+                    });
+                });
+
+                // Explore button hover effects
+                const exploreButtons = document.querySelectorAll('.explore-button');
+                exploreButtons.forEach(button => {
+                    button.addEventListener('mouseenter', function () {
+                        const arrow = this.querySelector('.explore-arrow');
+                        const text = this.querySelector('.explore-text');
+
+                        if (arrow) {
+                            arrow.style.transform = 'rotate(45deg) translateX(3px) translateY(-3px)';
+                        }
+                        if (text) {
+                            text.style.textDecorationColor = 'white';
+                        }
+                    });
+
+                    button.addEventListener('mouseleave', function () {
+                        const arrow = this.querySelector('.explore-arrow');
+                        const text = this.querySelector('.explore-text');
+
+                        if (arrow) {
+                            arrow.style.transform = 'rotate(45deg)';
+                        }
+                        if (text) {
+                            text.style.textDecorationColor = 'rgba(255, 255, 255, 0.8)';
+                        }
+                    });
+                });
+
+                // View all link hover effect
+                const viewAllLink = document.querySelector('.view-all-link-elegant');
+                if (viewAllLink) {
+                    viewAllLink.addEventListener('mouseenter', function () {
+                        const icon = this.querySelector('i');
+                        if (icon) {
+                            icon.style.transform = 'translateX(4px)';
+                        }
+                    });
+
+                    viewAllLink.addEventListener('mouseleave', function () {
+                        const icon = this.querySelector('i');
+                        if (icon) {
+                            icon.style.transform = '';
+                        }
+                    });
+                }
+
+                // Scroll animation for shop categories
+                const shopObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateY(0)';
+                        }
+                    });
+                }, observerOptions);
+
+                // Observe cards
+                cards.forEach(card => {
+                    shopObserver.observe(card);
+                });
+            }
+        });
+
+        // Testimonials section scroll functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const container = document.getElementById('testimonialsContainer');
+            const track = document.getElementById('customScrollbar');
+            const thumb = document.getElementById('scrollThumb');
+
+            // Calculate and set thumb height
+            function updateScrollbar() {
+                const containerHeight = container.clientHeight;
+                const scrollHeight = container.scrollHeight;
+                const scrollableHeight = scrollHeight - containerHeight;
+
+                if (scrollableHeight <= 0) {
+                    thumb.style.display = 'none';
+                    return;
+                }
+
+                thumb.style.display = 'block';
+
+                // Calculate thumb height based on visible area
+                const thumbHeight = (containerHeight / scrollHeight) * track.clientHeight;
+                thumb.style.height = Math.max(thumbHeight, 40) + 'px'; // Minimum 40px
+
+                // Update thumb position
+                updateThumbPosition();
+            }
+
+            // Update thumb position based on scroll
+            function updateThumbPosition() {
+                const containerHeight = container.clientHeight;
+                const scrollHeight = container.scrollHeight;
+                const scrollTop = container.scrollTop;
+                const scrollableHeight = scrollHeight - containerHeight;
+
+                if (scrollableHeight <= 0) return;
+
+                // Calculate thumb position
+                const thumbTop = (scrollTop / scrollableHeight) * (track.clientHeight - thumb.offsetHeight);
+                thumb.style.top = thumbTop + 'px';
+            }
+
+            // Make thumb draggable
+            let isDragging = false;
+            let startY;
+            let startScrollTop;
+
+            thumb.addEventListener('mousedown', function (e) {
+                isDragging = true;
+                startY = e.clientY;
+                startScrollTop = container.scrollTop;
+                e.preventDefault();
+
+                document.addEventListener('mousemove', handleMouseMove);
+                document.addEventListener('mouseup', handleMouseUp);
+
+                thumb.style.backgroundColor = '#444';
+            });
+
+            function handleMouseMove(e) {
+                if (!isDragging) return;
+
+                const deltaY = e.clientY - startY;
+                const containerHeight = container.clientHeight;
+                const scrollHeight = container.scrollHeight;
+                const scrollableHeight = scrollHeight - containerHeight;
+
+                // Calculate new scroll position
+                const thumbMoveRatio = deltaY / (track.clientHeight - thumb.offsetHeight);
+                const newScrollTop = startScrollTop + (thumbMoveRatio * scrollableHeight);
+
+                // Set new scroll position
+                container.scrollTop = Math.max(0, Math.min(newScrollTop, scrollableHeight));
+            }
+
+            function handleMouseUp() {
+                isDragging = false;
+                thumb.style.backgroundColor = '#111';
+
+                document.removeEventListener('mousemove', handleMouseMove);
+                document.removeEventListener('mouseup', handleMouseUp);
+            }
+
+            // Click on track to jump
+            track.addEventListener('click', function (e) {
+                const trackRect = track.getBoundingClientRect();
+                const clickY = e.clientY - trackRect.top;
+                const thumbHeight = thumb.offsetHeight;
+
+                // Calculate where thumb should be placed
+                const thumbTop = clickY - (thumbHeight / 2);
+                const maxThumbTop = track.clientHeight - thumbHeight;
+
+                // Calculate corresponding scroll position
+                const containerHeight = container.clientHeight;
+                const scrollHeight = container.scrollHeight;
+                const scrollableHeight = scrollHeight - containerHeight;
+
+                const scrollTop = (Math.max(0, Math.min(thumbTop, maxThumbTop)) / (track.clientHeight - thumbHeight)) * scrollableHeight;
+                container.scrollTop = scrollTop;
+            });
+
+            // Update scrollbar on container scroll
+            container.addEventListener('scroll', updateThumbPosition);
+
+            // Update scrollbar on window resize
+            window.addEventListener('resize', updateScrollbar);
+
+            // Initialize scrollbar
+            updateScrollbar();
+
+            // Smooth scroll on wheel
+            container.addEventListener('wheel', function (e) {
+                container.scrollBy({
+                    top: e.deltaY,
+                    behavior: 'smooth'
+                });
+                e.preventDefault();
+            }, { passive: false });
+        });
+    </script>
+    
+    
+
+    
+
+<!-- MINIMAL SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+    <!-- SEPARATE SEARCH BOX -->
+    <div class="search-box-container">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+        </div>
+    </div>
+
+    <!-- SEARCH POPUP -->
+    <div class="search-popup" id="searchPopup">
+        <!-- Products will be shown here when searching -->
+        <div id="searchResultsContainer"></div>
+        
+        <!-- Default categories when no search -->
+        <div id="defaultContent" class="default-content">
+            <div class="empty-search">
+                <i class="fas fa-search"></i>
+                <!-- <p>Start typing to search products</p> -->
+                <small>Search by name or category</small>
+            </div>
+            
+            <!-- Categories Section -->
+            <div class="section-separator"></div>
+            
+            <div class="categories-section">
+                <div class="section-header">
+                    <div class="section-title">Categories</div>
+                </div>
+                
+                <div class="category-grid" id="categoryResults"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<script>
+
+// SEARCH FUNCTIONALITY
+const searchBtn = document.querySelector(".search-btn");
+const overlay = document.getElementById("searchOverlay");
+const popup = document.getElementById("searchPopup");
+const input = document.getElementById("searchInput");
+const searchResultsContainer = document.getElementById("searchResultsContainer");
+const defaultContent = document.getElementById("defaultContent");
+const categoryBox = document.getElementById("categoryResults");
+const resultCount = document.getElementById("resultCount");
+
+// Product data (same as before)
+const allProducts = [
+    
+      /* ================= PENDA ================= */
+      { name: "Sihori Mawa Penda", price: 320, weight: "kg", cat: "penda", img: "img/penda.jpg" },
+      { name: "Kesar Mawa Penda", price: 360, weight: "kg", cat: "penda", img: "img/penda.jpg" },
+      { name: "Elaichi Penda", price: 340, weight: "kg", cat: "penda", img: "img/penda.jpg" },
+      { name: "Pure Ghee Penda", price: 380, weight: "kg", cat: "penda", img: "img/penda.jpg" },
+      { name: "Dry Fruit Penda", price: 420, weight: "kg", cat: "penda", img: "img/penda.jpg" },
+      { name: "Milk Penda", price: 300, weight: "kg", cat: "penda", img: "img/penda.jpg" },
+      { name: "Desi Ghee Penda", price: 390, weight: "kg", cat: "penda", img: "img/penda.jpg" },
+      { name: "Royal Penda", price: 450, weight: "kg", cat: "penda", img: "img/penda.jpg" },
+
+      /* ================= MITHAI ================= */
+      { name: "Kaju Katli", price: 880, weight: "kg", cat: "mithai", img: "img/mithai.jpg" },
+      { name: "Magas", price: 420, weight: "kg", cat: "mithai", img: "img/mithai.jpg" },
+      { name: "Mohanthal", price: 460, weight: "kg", cat: "mithai", img: "img/mithai.jpg" },
+      { name: "Milk Barfi", price: 520, weight: "kg", cat: "mithai", img: "img/mithai.jpg" },
+      { name: "Malai Barfi", price: 540, weight: "kg", cat: "mithai", img: "img/mithai.jpg" },
+      { name: "Kalakand", price: 500, weight: "kg", cat: "mithai", img: "img/mithai.jpg" },
+      { name: "Besan Ladoo", price: 400, weight: "kg", cat: "mithai", img: "img/mithai.jpg" },
+      { name: "Motichoor Ladoo", price: 450, weight: "kg", cat: "mithai", img: "img/mithai.jpg" },
+
+      /* ================= DAIRY ================= */
+      { name: "Pure Desi Ghee", price: 650, weight: "kg", cat: "dairy", img: "img/dairy.jpg" },
+      { name: "Fresh White Butter", price: 520, weight: "kg", cat: "dairy", img: "img/dairy.jpg" },
+      { name: "Farm Fresh Milk", price: 70, weight: "ltr", cat: "dairy", img: "img/dairy.jpg" },
+      { name: "Homemade Curd", price: 90, weight: "kg", cat: "dairy", img: "img/dairy.jpg" },
+      { name: "Fresh Paneer", price: 420, weight: "kg", cat: "dairy", img: "img/dairy.jpg" },
+      { name: "Buttermilk", price: 50, weight: "ltr", cat: "dairy", img: "img/dairy.jpg" },
+      { name: "Malai", price: 380, weight: "kg", cat: "dairy", img: "img/dairy.jpg" },
+      { name: "Khoya", price: 450, weight: "kg", cat: "dairy", img: "img/dairy.jpg" },
+
+      /* ================= NAMKEEN ================= */
+      { name: "Bhavnagari Gathiya", price: 300, weight: "kg", cat: "namkeen", img: "img/namkeen.jpg" },
+      { name: "Tikha Gathiya", price: 220, weight: "kg", cat: "namkeen", img: "img/namkeen.jpg" },
+      { name: "Sev Mamra", price: 180, weight: "kg", cat: "namkeen", img: "img/namkeen.jpg" },
+      { name: "Farsan Mix", price: 260, weight: "kg", cat: "namkeen", img: "img/namkeen.jpg" },
+      { name: "Masala Sev", price: 230, weight: "kg", cat: "namkeen", img: "img/namkeen.jpg" },
+      { name: "Butter Chakli", price: 290, weight: "kg", cat: "namkeen", img: "img/namkeen.jpg" },
+      { name: "Premium Farsan", price: 320, weight: "kg", cat: "namkeen", img: "img/namkeen.jpg" },
+      { name: "Festival Namkeen Mix", price: 350, weight: "kg", cat: "namkeen", img: "img/namkeen.jpg" },
+
+      /* ================= SHREEKHAND ================= */
+      { name: "Kesar Shreekhand", price: 380, weight: "kg", cat: "shreekhand", img: "img/shreekhand.jpg" },
+      { name: "Elaichi Shreekhand", price: 360, weight: "kg", cat: "shreekhand", img: "img/shreekhand.jpg" },
+      { name: "Mango Shreekhand", price: 420, weight: "kg", cat: "shreekhand", img: "img/shreekhand.jpg" },
+      { name: "Dry Fruit Shreekhand", price: 460, weight: "kg", cat: "shreekhand", img: "img/shreekhand.jpg" },
+      { name: "Traditional Shreekhand", price: 350, weight: "kg", cat: "shreekhand", img: "img/shreekhand.jpg" }
+
+];
+
+// Default categories (always shown)
+const defaultCategories = [
+    { 
+        name: "All", 
+        cat: "all", 
+        img: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&auto=format&fit=crop",
+        count: allProducts.length
+    },
+    { 
+        name: "Sweets", 
+        cat: "sweets", 
+        img: "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400&auto=format&fit=crop",
+        count: allProducts.filter(p => ['penda', 'mithai', 'shreekhand'].includes(p.cat)).length
+    },
+    { 
+        name: "Namkeen", 
+        cat: "namkeen", 
+        img: "https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=400&auto=format&fit=crop",
+        count: allProducts.filter(p => p.cat === 'namkeen').length
+    }
+];
+
+
+/* OPEN SEARCH */
+searchBtn.onclick = () => {
+    overlay.classList.add("show");
+    input.focus();
+    showDefaultContent();
+};
+
+/* CLOSE SEARCH */
+overlay.addEventListener("click", e => {
+    if (e.target === overlay) {
+        overlay.classList.remove("show");
+        clearSearch();
+    }
+});
+
+// Close on ESC key
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && overlay.classList.contains('show')) {
+        overlay.classList.remove("show");
+        clearSearch();
+    }
+});
+
+/* CLEAR SEARCH */
+function clearSearch() {
+    input.value = "";
+    showDefaultContent();
+}
+
+/* SHOW DEFAULT CONTENT (no search) */
+function showDefaultContent() {
+    searchResultsContainer.innerHTML = "";
+    defaultContent.style.display = "block";
+    renderDefaultCategories();
+}
+
+/* HIDE DEFAULT CONTENT (when searching) */
+function hideDefaultContent() {
+    defaultContent.style.display = "none";
+}
+
+/* LIVE SEARCH */
+input.addEventListener("input", debounce(() => {
+    const query = input.value.trim().toLowerCase();
+    
+    if (query === "") {
+        showDefaultContent();
+        return;
+    }
+
+    // Hide default content
+    hideDefaultContent();
+
+    // Filter products
+    const results = allProducts.filter(p =>
+        p.name.toLowerCase().includes(query) ||
+        p.cat.toLowerCase().includes(query)
+    );
+
+    // Render search results
+    renderSearchResults(results, query);
+}, 200));
+
+/* RENDER SEARCH RESULTS */
+function renderSearchResults(products, query) {
+    searchResultsContainer.innerHTML = "";
+    
+    if (products.length === 0) {
+        searchResultsContainer.innerHTML = `
+            <div class="products-section">
+                <div class="section-header">
+                    <div class="section-title">Products</div>
+                    <div class="results-count">0 results</div>
+                </div>
+                <div class="no-results">
+                    <i class="fas fa-search"></i>
+                    <p>No results for "${query}"</p>
+                </div>
+            </div>
+            
+            <div class="section-separator"></div>
+            
+            <div class="categories-section">
+                <div class="section-header">
+                    <div class="section-title">Categories</div>
+                </div>
+                ${renderDefaultCategoriesHTML()}
+            </div>
+        `;
+        return;
+    }
+    
+    // Create products section
+    let productsHTML = `
+        <div class="products-section">
+            <div class="section-header">
+                <div class="section-title">Products</div>
+                <div class="results-count">${products.length} ${products.length === 1 ? 'result' : 'results'}</div>
+            </div>
+            <div class="product-list">
+    `;
+    
+    products.forEach(p => {
+        productsHTML += `
+            <div class="product-item" onclick="openProduct('${p.cat}')">
+                <img src="${p.img}" class="product-image" alt="${p.name}" onerror="this.src='https://via.placeholder.com/50'">
+                <div class="product-info">
+                    <div class="product-name">${p.name}</div>
+                    <div class="product-category">${getCategoryDisplay(p.cat)}</div>
+                </div>
+                <div class="product-price">₹${p.price}</div>
+            </div>
+        `;
+    });
+    
+    productsHTML += `
+            </div>
+        </div>
+        
+        <div class="section-separator"></div>
+        
+        <div class="categories-section">
+            <div class="section-header">
+                <div class="section-title">Categories</div>
+            </div>
+            ${renderDefaultCategoriesHTML()}
+        </div>
+    `;
+    
+    searchResultsContainer.innerHTML = productsHTML;
+    
+    // Auto scroll products if many
+    const productList = searchResultsContainer.querySelector('.product-list');
+    if (productList && productList.scrollHeight > productList.clientHeight) {
+        productList.scrollTop = 0;
+    }
+}
+
+/* RENDER DEFAULT CATEGORIES (for category box) */
+function renderDefaultCategories() {
+    categoryBox.innerHTML = "";
+    
+    defaultCategories.forEach(c => {
+        categoryBox.innerHTML += `
+            <div class="category-item" onclick="openCategory('${c.cat}')">
+                <img src="${c.img}" class="category-image" alt="${c.name}" onerror="this.src='https://via.placeholder.com/50'">
+                <div class="category-info">
+                    <div class="category-name">${c.name}</div>
+                    <div class="category-count">${c.count} products</div>
+                </div>
+            </div>
+        `;
+    });
+}
+
+/* RENDER DEFAULT CATEGORIES HTML (for search results) */
+function renderDefaultCategoriesHTML() {
+    let html = '';
+    defaultCategories.forEach(c => {
+        html += `
+            <div class="category-item" onclick="openCategory('${c.cat}')">
+                <img src="${c.img}" class="category-image" alt="${c.name}" onerror="this.src='https://via.placeholder.com/50'">
+                <div class="category-info">
+                    <div class="category-name">${c.name}</div>
+                    <div class="category-count">${c.count} products</div>
+                </div>
+            </div>
+        `;
+    });
+    return html;
+}
+
+/* HELPER FUNCTIONS */
+function getCategoryDisplay(cat) {
+    const catMap = {
+        'penda': 'Penda',
+        'mithai': 'Mithai',
+        'namkeen': 'Namkeen',
+        'shreekhand': 'Shreekhand',
+        'dairy': 'Dairy'
+    };
+    return catMap[cat] || cat;
+}
+
+/* NAVIGATION FUNCTIONS */
+function openProduct(cat) {
+    window.location.href = `productt.html?cat=${cat}`;
+}
+
+function openCategory(cat) {
+    // "all" category should be passed as is
+    window.location.href = `productt.html?cat=${cat}`;
+}
+
+/* DEBOUNCE FUNCTION FOR BETTER PERFORMANCE */
+function debounce(func, wait) {
+    let timeout;
+    return function executedFunction(...args) {
+        const later = () => {
+            clearTimeout(timeout);
+            func(...args);
+        };
+        clearTimeout(timeout);
+        timeout = setTimeout(later, wait);
+    };
+}
+
+// Prevent search input from closing when clicking inside popup
+document.addEventListener('click', (e) => {
+    if (e.target.closest('.search-popup') || e.target.closest('.search-box-container')) {
+        e.stopPropagation();
+    }
+});
+
+// Initialize on page load
+document.addEventListener('DOMContentLoaded', () => {
+    renderDefaultCategories();
+});
+
+</script>
+
+
+
+</body>
+
+</html>

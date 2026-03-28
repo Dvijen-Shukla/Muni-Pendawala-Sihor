@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muni Pendawala – Traditional Sweets</title>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- FONTS -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    /* ================= PURE WHITE • RED THEME ================= */
+    :root {
+      --red: #c4161c;
+      --red-dark: #8f0f14;
+      --yellow: #f2c94c;
+      /* decorative only */
+      --white: #ffffff;
+      --border: #e6e6e6;
+      --text: #1f1f1f;
+      --muted: #777;
+    }
+
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      background: #ffffff;
+    }
+
+    body {
+      color: var(--text);
+    }
+
+    /* PAGE */
+    .page {
+      max-width: 100vw;
+      margin: auto;
+      background: #ffffff;
+    }
+
+
+    /* Section Header - Left Aligned */
+    .shop-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin: 80px 0px;
+      padding: 40px;
+    }
+
+    .shop-title-container {
+      flex: 1;
+      min-width: 300px;
+      max-width: 600px;
+    }
+
+    .shop-overview {
+      font-size: 13px;
+      font-weight: 500;
+      color: #8B0000;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .shop-main-title {
+      font-size: 48px;
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 40px;
+      background: linear-gradient(140deg, #222 20%, #ff4d0096 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      position: relative;
+      letter-spacing: -0.5px;
+    }
+
+    .shop-subtitle-container {
+      flex: 1;
+      min-width: 300px;
+      max-width: 500px;
+      padding-top: 10px;
+    }
+
+    .shop-subtitle {
+      font-size: 20px;
+      font-weight: 550;
+      letter-spacing: -.5px;
+      line-height: 1.4;
+      color: #222;
+    }
+
+    /* FILTER BAR */
+    .filter-bar {
+      padding: 20px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      background: #ffffff;
+    }
+
+    .filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .filter {
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 13px;
+      color: var(--text);
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .filter:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .filter.active {
+      border-color: var(--red);
+      color: var(--red);
+      font-weight: 500;
+    }
+
+    /* SORT BUTTON */
+    .action-btn {
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 13px;
+      color: var(--text);
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .action-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    /* INFO */
+    .info {
+      padding: 0 48px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      background: #ffffff;
+    }
+
+    /* PRODUCTS */
+    .products {
+      padding: 0 48px 40px;
+      background: #ffffff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    /* CARD */
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      background: #ffffff;
+    }
+
+    /* IMAGE */
+    .image-wrap {
+      width: 100%;
+      aspect-ratio: 1/1;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .image-wrap img {
+      width: 100%;
+    }
+
+    /* TEXT */
+    .card h4 {
+      margin-top: 14px;
+      font-size: 15px;
+      color: var(--red-dark);
+    }
+
+    .price {
+      margin-top: 6px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .rating {
+      font-size: 12px;
+      color: var(--yellow);
+    }
+
+    /* PAGINATION */
+    .pagination {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding-bottom: 48px;
+      background: #ffffff;
+    }
+
+    .page-btn {
+      padding: 6px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .page-btn.active {
+      background: var(--red);
+      color: #ffffff;
+      border-color: var(--red);
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:1024px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width:640px) {
+
+      header,
+      .hero,
+      .filter-bar,
+      .products {
+        padding: 24px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  
+    <div id="navbar"></div>
+  
+  <div class="page">
+
+    <header>
+      <div class="logo">Muni Pendawala – Sihor</div>
+    </header>
+
+
+    <div class="shop-header">
+      <div class="shop-title-container">
+        <span class="shop-overview">Premium Collections</span>
+        <h1 class="shop-main-title">Shop by Categories</h1>
+      </div>
+      <div class="shop-subtitle-container">
+        <p class="shop-subtitle">Discover our traditional sweets and snacks across five distinct categories,
+          each representing our century-old legacy of quality and purity.</p>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filters">
+        <div class="filter active" data-cat="all">All</div>
+        <div class="filter" data-cat="penda">Penda</div>
+        <div class="filter" data-cat="mithai">Mithai</div>
+        <div class="filter" data-cat="dairy">Dairy</div>
+        <div class="filter" data-cat="namkeen">Namkeen</div>
+      </div>
+      <div class="action-btn" id="sortPrice">Sort by price ↑</div>
+    </div>
+
+    <div class="info" id="countText"></div>
+
+    <section class="products">
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <div class="pagination" id="pagination"></div>
+
+  </div>
+  
+
+  
+
+    <div id="footer"></div>
+
+    <script src="common.js"></script>
+  
+
+  <script>
+    const PER_PAGE = 8;
+    let currentPage = 1;
+    let currentList = [];
+    let sortAsc = true;
+
+    const categories = ["penda", "mithai", "dairy", "namkeen"];
+    const products = [];
+
+    for (let i = 1; i <= 55; i++) {
+      products.push({
+        name: `Product ${i}`,
+        price: 150 + i * 6,
+        cat: categories[i % 4],
+        img: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+      });
+    }
+
+    currentList = [...products];
+
+    const grid = document.getElementById("productGrid");
+    const countText = document.getElementById("countText");
+    const pagination = document.getElementById("pagination");
+
+    function render() {
+      grid.innerHTML = "";
+      const start = (currentPage - 1) * PER_PAGE;
+      const pageItems = currentList.slice(start, start + PER_PAGE);
+
+      pageItems.forEach(p => {
+        grid.innerHTML += `
+      <div class="card">
+        <div class="image-wrap">
+          <img src="${p.img}?w=400&auto=format" alt="${p.name}">
+        </div>
+        <h4>${p.name}</h4>
+        <div class="price">₹${p.price}</div>
+        <div class="rating">★★★★★</div>
+      </div>
+    `;
+      });
+
+      countText.textContent = `Showing ${pageItems.length} of ${currentList.length} products`;
+      renderPagination();
+    }
+
+    function renderPagination() {
+      pagination.innerHTML = "";
+      const pages = Math.ceil(currentList.length / PER_PAGE);
+      for (let i = 1; i <= pages; i++) {
+        pagination.innerHTML += `
+      <div class="page-btn ${i === currentPage ? "active" : ""}" onclick="goPage(${i})">${i}</div>
+    `;
+      }
+    }
+
+    function goPage(p) {
+      currentPage = p;
+      render();
+    }
+
+    /* FILTER */
+    document.querySelectorAll(".filter").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const cat = btn.dataset.cat;
+        currentList = cat === "all" ? [...products] : products.filter(p => p.cat === cat);
+        currentPage = 1;
+        render();
+      };
+    });
+
+    /* SORT */
+    document.getElementById("sortPrice").onclick = () => {
+      sortAsc = !sortAsc;
+      currentList = [...currentList].sort((a, b) => sortAsc ? a.price - b.price : b.price - a.price);
+      document.getElementById("sortPrice").textContent =
+        sortAsc ? "Sort by price ↑" : "Sort by price ↓";
+      currentPage = 1;
+      render();
+    };
+
+    render();
+  </script>
+
+</body>
+
+</html>
